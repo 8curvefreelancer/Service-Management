@@ -46,3 +46,17 @@ Admin Email/Password နဲ့ဝင်ပါ။ **Setting → Data & Backup →
 | `Waiting for admin approval` | Admin က Setting → Users မှာ Role ပေးရမယ် |
 | `No profile found` | `setup.sql` မ run ခင် user ဆောက်ထားတာ။ README ထဲက insert SQL နဲ့ admin ပြန်ပေးပါ |
 | လင့်ခ်ဖွင့်တာ 404 | `public/index.html` ရှိမရှိ၊ Vercel မှာ Framework Preset = Other ဖြစ်မဖြစ် စစ်ပါ |
+
+## Warehouse (ဂိုဒေါင်) - အဆင့် ၁
+**လိပ်စာ:** `https://သင့်လင့်/warehouse/` (Service စနစ်ရဲ့ ခေါင်းစီးက **🏭 Warehouse** ခလုတ်ကနေလည်း ဝင်လို့ရပါတယ်)။ Login တူတူပါ။
+
+**Supabase မှာ run ရမယ့် SQL (အစဉ်လိုက်၊ တစ်ကြိမ်စီ)**
+1. `docs/setup.sql` (ဒါကို အရင်က run ပြီးသားဆိုရင် ထပ်မလိုပါ)
+2. `docs/warehouse_phase1.sql` - ဂိုဒေါင်ဇယားများ၊ ခွင့်ပြုချက်၊ stock တွက်ချက်ပုံ
+3. `docs/warehouse_selftest.sql` - စမ်းသပ်စစ်ဆေးမှု။ **အဆုံးမှာ error တစ်ခုပေါ်တာ ပုံမှန်ပါ။** အဲဒီ error ထဲက `SELFTEST REPORT` ကို ဖတ်ပါ။ အကုန် `PASS` ဖြစ်ရမယ်၊ ဒေတာအားလုံး ပြန်ဖျက်ပြီးသားပါ။ `FAIL` ပါရင် ကျွန်တော့်ကို ပြပါ။
+
+**ပထမဆုံး သုံးပုံ**
+1. **Settings** မှာ Store တွေ (၃-၄ ခု) ထည့်ပါ။ ဝန်ထမ်းကို Store ခွင့်ပြုချက်ပေးပါ (admin သာ)။
+2. **Items** မှာ ပစ္စည်းထည့်ပါ။ Category ကို ရိုက်ထည့်ရင် မရှိတာဆိုရင် အသစ်ဖန်တီးပြီး ချက်ချင်းချိတ်ပါတယ်။
+3. **Opening Stock** မှာ အစပိုင်းလက်ကျန်ကို Store တစ်ခုချင်း ထည့်ပါ။ (Serial ပစ္စည်းဆိုရင် Serial တွေ တစ်ကြောင်းတစ်ခုရိုက်)
+4. **Inventory** မှာ Store အလိုက်နဲ့ Total ကို ချက်ချင်းကြည့်ပါ။
