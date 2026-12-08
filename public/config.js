@@ -2,5 +2,5 @@
 // Use the "anon public" key only. NEVER put the service_role key here.
 window.APP_CONFIG = {
   SUPABASE_URL: "https://tbpqblemjjbndafywxdw.supabase.co",
-  SUPABASE_KEY: "sb_publishable_5Yxgnydffl97px3_erdYQg_PnOKfh6V"
+  SUPABASE_KEY: "sb_publishable_sLnswhnSVaQnm2_d9dmtuQ_JZvpf1E-"
 };
