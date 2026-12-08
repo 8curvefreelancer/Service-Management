@@ -657,7 +657,7 @@ const MYT=/[\u1000-\u109F\uA9E0-\uA9FF\uAA60-\uAA7F]/,MYG=/[\u1000-\u109F\uA9E0-
 function myOK(t){if(MYOK.test(t.id||""))return true;const h=(t.getAttribute("onchange")||"")+" "+(t.getAttribute("oninput")||"");if(/S\.shop\.email/.test(h))return false;return /S\.shop\.|setJ\('(customer|desc)'|'desc'|fq=|wset\('wq'|dsearch|jobSearch|setCo\('n|setCoN|setPr\('|'sup'/.test(h)}
 document.addEventListener("input",e=>{const t=e.target;if(!t.matches||!t.matches('input:not([type=checkbox]):not([type=radio]):not([type=file]),textarea'))return;const v=t.value;if(!MYT.test(v)||myOK(t))return;const n=v.replace(MYG,""),p=(t.selectionStart||0)-(v.length-n.length);t.value=n;try{t.setSelectionRange(p,p)}catch(_){}toast(L("ဤအကွက်တွင် English နှင့် ဂဏန်းများသာ ခွင့်ပြုသည်","This field allows English letters and numbers only"))},true);
 /* ================= Supabase layer (overrides the Claude-hosted db layer) ================= */
-const CFG=window.APP_CONFIG||{},SUPABASE_URL=CFG.SUPABASE_URL||"https://tbpqblemjjbndafywxdw.supabase.co",SUPABASE_KEY=CFG.SUPABASE_KEY||"sb_publishable_5Yxgnydffl97px3_erdYQg_PnOKfh6V";
+const CFG=window.APP_CONFIG||{},SUPABASE_URL=CFG.SUPABASE_URL||"https://tbpqblemjjbndafywxdw.supabase.co",SUPABASE_KEY=CFG.SUPABASE_KEY||"sb_publishable_sLnswhnSVaQnm2_d9dmtuQ_JZvpf1E-";
 window.sb=null;
 let SB_ERR="";
 function loadScript(u){return new Promise((ok,no)=>{const e=document.createElement("script");e.src=u;e.onload=ok;e.onerror=()=>no(new Error("load "+u));document.head.appendChild(e)})}
